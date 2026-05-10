@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reporte Social Media — The Secret by Zoraida Sandria — Abr–May 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --arena:    #ccc0b4;
+    --nude:     #8f7e6d;
+    --espresso: #39281f;
+    --terrac:   #B5614A;
+    --bg:       #f5ede6;
+    --white:    #ffffff;
+    --dark:     #2a1f18;
+    --mid:      #6b5d52;
+    --light:    #faf5f0;
+    --border:   #e2d8cf;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'DM Sans', system-ui, sans-serif; background: var(--bg); color: var(--dark); line-height: 1.65; font-size: 14.5px; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
+
+  /* HEADER */
+  .report-header { background: var(--white); border-bottom: 1px solid var(--border); padding: 52px 0 44px; }
+  .header-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 36px; }
+  .brand-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--nude); margin-bottom: 12px; }
+  .brand-name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2.8rem; font-weight: 300; font-style: italic; color: var(--dark); line-height: 1.1; margin-bottom: 6px; }
+  .report-subtitle { font-size: 12px; color: var(--mid); letter-spacing: 0.06em; }
+  .period-label { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-weight: 300; color: var(--arena); line-height: 1; margin-bottom: 4px; text-align: right; }
+  .period-sub { font-size: 10px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--nude); text-align: right; display: block; }
+  .header-divider { height: 1px; background: var(--border); margin-bottom: 20px; }
+  .header-meta { display: flex; gap: 28px; flex-wrap: wrap; }
+  .header-meta-item { display: flex; align-items: center; gap: 7px; font-size: 11.5px; color: var(--mid); }
+  .meta-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--espresso); flex-shrink: 0; }
+
+  /* DOWNLOAD BAR */
+  .download-bar { background: var(--light); border-bottom: 1px solid var(--border); padding: 11px 0; position: sticky; top: 0; z-index: 100; }
+  .download-bar .container { display: flex; justify-content: space-between; align-items: center; }
+  .download-bar-title { font-size: 11px; color: var(--mid); font-weight: 500; letter-spacing: 0.05em; }
+  .btn-download { background: var(--terrac); color: var(--white); border: none; padding: 8px 20px; border-radius: 6px; font-family: 'DM Sans', sans-serif; font-size: 11.5px; font-weight: 600; cursor: pointer; letter-spacing: 0.04em; transition: opacity 0.18s; }
+  .btn-download:hover { opacity: 0.88; }
+
+  /* BODY */
+  .report-body { padding: 40px 0 72px; }
+
+  /* SECTIONS */
+  .section { background: var(--white); border-radius: 12px; padding: 36px 38px; margin-bottom: 20px; border: 1px solid var(--border); }
+  .section-header { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+  .section-num { width: 36px; height: 36px; border-radius: 6px; background: var(--arena); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: var(--espresso); flex-shrink: 0; margin-top: 2px; }
+  .section-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--nude); margin-bottom: 3px; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 600; color: var(--dark); letter-spacing: -0.01em; }
+
+  /* EXECUTIVE TEXT */
+  .executive-text { font-size: 14.5px; line-height: 1.82; color: var(--dark); background: var(--light); border-radius: 8px; padding: 22px 26px; border-left: 3px solid var(--arena); margin-bottom: 22px; }
+
+  /* HIGHLIGHT ALERT */
+  .highlight-alert { background: #fdf0ec; border: 1px solid #f0c4b6; border-left: 3px solid var(--terrac); border-radius: 8px; padding: 16px 20px; margin-bottom: 28px; font-size: 13.5px; color: #4a2318; line-height: 1.65; }
+  .highlight-alert strong { display: block; font-size: 13px; font-weight: 600; margin-bottom: 4px; color: var(--terrac); letter-spacing: 0.01em; }
+
+  /* KPI GRID */
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 14px; }
+  .kpi-card { background: var(--light); border-radius: 10px; padding: 20px 16px 18px; text-align: center; border: 1px solid var(--border); transition: transform 0.16s; }
+  .kpi-card:hover { transform: translateY(-2px); }
+  .kpi-icon { font-size: 18px; margin-bottom: 10px; display: block; }
+  .kpi-value { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 600; color: var(--dark); letter-spacing: -0.02em; line-height: 1; margin-bottom: 7px; display: block; }
+  .kpi-label { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--nude); display: block; margin-bottom: 9px; }
+  .kpi-delta { font-size: 10.5px; font-weight: 600; padding: 3px 10px; border-radius: 20px; display: inline-block; letter-spacing: 0.02em; }
+  .kpi-delta.up      { background: #fdf0ec; color: var(--terrac); }
+  .kpi-delta.down    { background: #fee2e2; color: #c0392b; }
+  .kpi-delta.neutral { background: #f5f0eb; color: var(--nude); }
+  .kpi-delta.star    { background: #fdf0ec; color: var(--terrac); border: 1px solid #f0c4b6; }
+
+  /* PLATFORM HEADERS */
+  .platform-header { display: flex; align-items: center; gap: 14px; margin: 28px 0 16px; padding: 14px 18px; border-radius: 8px; border: 1px solid var(--border); }
+  .platform-header.ig { background: #fdf5fb; border-left: 3px solid #C13584; }
+  .platform-header.fb { background: #f0f5ff; border-left: 3px solid #1877F2; }
+  .platform-logo { width: 32px; height: 32px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; }
+  .platform-logo.ig { background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); }
+  .platform-logo.fb { background: #1877F2; }
+  .platform-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--dark); }
+  .platform-handle { font-size: 11px; color: var(--mid); }
+  .platform-followers { font-size: 11px; color: var(--mid); margin-left: auto; }
+
+  /* TABLES */
+  .table-wrapper { overflow-x: auto; border-radius: 8px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead tr { background: var(--arena); }
+  thead th { padding: 12px 16px; text-align: left; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--espresso); }
+  tbody tr { border-bottom: 1px solid #f0e9e2; }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:nth-child(even) { background: #faf5f0; }
+  tbody tr:hover { background: #f5ede6; }
+  tbody td { padding: 11px 16px; color: var(--dark); font-size: 13px; }
+  tbody td strong { font-weight: 600; }
+  .tag { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.03em; }
+  .tag-success { background: #edf7f0; color: #276245; border: 1px solid #b7e4ca; }
+  .tag-warn    { background: #fef9ec; color: #8a5e14; border: 1px solid #f5d98b; }
+  .tag-danger  { background: #fef0f0; color: #9b2222; border: 1px solid #f5b0b0; }
+  .tag-star    { background: #fdf0ec; color: var(--terrac); border: 1px solid #f0c4b6; }
+  .tag-neutral { background: #f5f0eb; color: var(--nude); border: 1px solid var(--border); }
+
+  /* READING BOX */
+  .reading-box { background: var(--light); border-radius: 8px; padding: 18px 22px; margin-top: 16px; border: 1px solid var(--border); }
+  .reading-box strong { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--nude); display: block; margin-bottom: 12px; }
+  .reading-box ul { padding-left: 16px; font-size: 13.5px; line-height: 1.78; color: var(--dark); }
+  .reading-box li { margin-bottom: 7px; }
+  .reading-box li:last-child { margin-bottom: 0; }
+
+  /* DIVIDER */
+  .divider { height: 1px; background: var(--border); margin: 28px 0; }
+
+  /* INSIGHT LISTS */
+  .insight-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  .strength-item, .improve-item, .learning-item, .rec-item { display: flex; gap: 16px; align-items: flex-start; padding: 18px 20px; border-radius: 8px; border: 1px solid var(--border); font-size: 13.5px; line-height: 1.68; }
+  .strength-item { background: #f4fbf7; border-left: 3px solid #5aab7e; }
+  .improve-item  { background: #fef9ec; border-left: 3px solid #d4a843; }
+  .learning-item { background: #f0f6fe; border-left: 3px solid #6b9fd4; }
+  .rec-item      { background: var(--light); border-left: 3px solid var(--terrac); }
+  .item-icon { font-size: 15px; flex-shrink: 0; margin-top: 2px; color: var(--nude); font-style: normal; }
+  .item-title { font-weight: 600; margin-bottom: 4px; color: var(--dark); font-size: 13.5px; }
+  .item-detail { font-size: 13px; color: var(--mid); line-height: 1.7; }
+
+  /* REC */
+  .rec-number { width: 30px; height: 30px; border-radius: 50%; background: var(--terrac); color: var(--white); display: flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+  .rec-title { font-weight: 600; font-size: 13.5px; color: var(--dark); margin-bottom: 6px; }
+  .rec-why { font-size: 12.5px; color: var(--mid); margin-top: 5px; line-height: 1.68; }
+  .rec-how { font-size: 12.5px; color: var(--nude); margin-top: 5px; line-height: 1.68; }
+
+  /* DIAGNOSIS */
+  .diagnosis-box { background: var(--light); border-radius: 8px; padding: 28px 30px; border: 1px solid var(--border); border-left: 3px solid var(--arena); font-size: 14px; line-height: 1.85; color: var(--dark); }
+  .diagnosis-box p { margin-bottom: 16px; }
+  .diagnosis-box p:last-child { margin-bottom: 0; }
+
+  /* COMPARISON */
+  .comparison-reading { background: var(--light); border-radius: 8px; padding: 18px 22px; margin-top: 16px; border: 1px solid var(--border); border-left: 3px solid var(--nude); font-size: 13.5px; line-height: 1.78; color: var(--dark); }
+
+  /* FOOTER */
+  .report-footer { background: var(--espresso); color: rgba(255,255,255,0.45); padding: 36px 0; text-align: center; font-size: 11.5px; letter-spacing: 0.04em; }
+  .report-footer strong { color: var(--arena); }
+  .footer-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 300; font-style: italic; color: var(--arena); margin-bottom: 10px; display: block; }
+  .footer-line { margin-top: 5px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) { .container { padding: 0 18px; } .section { padding: 24px 20px; } .brand-name { font-size: 2rem; } .header-top { flex-direction: column; gap: 20px; } .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  /* ─── PRINT / PDF ─── */
+  @media print {
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      color-adjust: exact !important;
+    }
+    @page {
+      size: A4;
+      margin: 1.8cm 1.6cm 1.5cm 1.6cm;
+    }
+    html, body {
+      background: #ffffff !important;
+      font-size: 12px !important;
+      line-height: 1.55 !important;
+    }
+    .download-bar { display: none !important; }
+    .report-body { padding: 20px 0 0 !important; }
+    .container { max-width: 100% !important; padding: 0 !important; }
+    .section {
+      break-inside: avoid;
+      page-break-inside: avoid;
+      box-shadow: none !important;
+      margin-bottom: 14px !important;
+      padding: 20px 22px !important;
+      border: 1px solid #e2d8cf !important;
+      background: #ffffff !important;
+    }
+    .section-header {
+      margin-bottom: 16px !important;
+      padding-bottom: 12px !important;
+    }
+    /* Header */
+    .report-header {
+      padding: 28px 0 22px !important;
+      border-bottom: 1px solid #e2d8cf !important;
+    }
+    .brand-name { font-size: 2rem !important; }
+    .header-top { margin-bottom: 18px !important; }
+    .header-divider { margin-bottom: 12px !important; }
+    /* KPI grid */
+    .kpi-grid {
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 10px !important;
+    }
+    .kpi-card {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+      padding: 14px 10px 12px !important;
+      background: #faf5f0 !important;
+      border: 1px solid #e2d8cf !important;
+    }
+    .kpi-value { font-size: 1.5rem !important; }
+    .kpi-icon { font-size: 14px !important; margin-bottom: 6px !important; }
+    /* Highlight */
+    .highlight-alert {
+      background: #fdf0ec !important;
+      border: 1px solid #f0c4b6 !important;
+      border-left: 3px solid #B5614A !important;
+      break-inside: avoid !important;
+      margin-bottom: 14px !important;
+      padding: 12px 16px !important;
+    }
+    .executive-text {
+      background: #faf5f0 !important;
+      border-left: 3px solid #ccc0b4 !important;
+      padding: 14px 18px !important;
+      margin-bottom: 14px !important;
+    }
+    /* Tables */
+    .table-wrapper {
+      overflow: visible !important;
+      break-inside: avoid !important;
+    }
+    table { break-inside: auto !important; font-size: 11px !important; }
+    thead { display: table-header-group !important; }
+    thead tr { background: #ccc0b4 !important; }
+    thead th {
+      padding: 8px 10px !important;
+      font-size: 9px !important;
+      color: #39281f !important;
+      background: #ccc0b4 !important;
+    }
+    tbody td { padding: 7px 10px !important; font-size: 11px !important; }
+    tbody tr:nth-child(even) { background: #faf5f0 !important; }
+    tbody tr { border-bottom: 1px solid #f0e9e2 !important; break-inside: avoid !important; }
+    /* Platform headers */
+    .platform-header {
+      break-inside: avoid !important;
+      margin: 16px 0 10px !important;
+      padding: 10px 14px !important;
+    }
+    .platform-header.ig { background: #fdf5fb !important; border-left: 3px solid #C13584 !important; }
+    .platform-header.fb { background: #f0f5ff !important; border-left: 3px solid #1877F2 !important; }
+    /* Reading boxes */
+    .reading-box {
+      background: #faf5f0 !important;
+      border: 1px solid #e2d8cf !important;
+      padding: 12px 16px !important;
+      break-inside: avoid !important;
+    }
+    .reading-box li { margin-bottom: 5px !important; font-size: 11.5px !important; }
+    /* Insight lists */
+    .insight-list { gap: 8px !important; }
+    .strength-item, .improve-item, .learning-item, .rec-item {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+      padding: 12px 14px !important;
+      font-size: 12px !important;
+    }
+    .strength-item { background: #f4fbf7 !important; border-left: 3px solid #5aab7e !important; }
+    .improve-item  { background: #fef9ec !important; border-left: 3px solid #d4a843 !important; }
+    .learning-item { background: #f0f6fe !important; border-left: 3px solid #6b9fd4 !important; }
+    .rec-item      { background: #faf5f0 !important; border-left: 3px solid #B5614A !important; }
+    .item-detail { font-size: 11px !important; }
+    .rec-number {
+      background: #B5614A !important;
+      color: #ffffff !important;
+      width: 24px !important; height: 24px !important;
+      font-size: 11px !important;
+    }
+    /* Tags */
+    .tag { font-size: 9.5px !important; padding: 2px 7px !important; }
+    .tag-success { background: #edf7f0 !important; color: #276245 !important; border: 1px solid #b7e4ca !important; }
+    .tag-warn    { background: #fef9ec !important; color: #8a5e14 !important; border: 1px solid #f5d98b !important; }
+    .tag-danger  { background: #fef0f0 !important; color: #9b2222 !important; border: 1px solid #f5b0b0 !important; }
+    .tag-star    { background: #fdf0ec !important; color: #B5614A !important; border: 1px solid #f0c4b6 !important; }
+    /* Diagnosis */
+    .diagnosis-box {
+      background: #faf5f0 !important;
+      border-left: 3px solid #ccc0b4 !important;
+      border: 1px solid #e2d8cf !important;
+      padding: 18px 22px !important;
+      font-size: 12px !important;
+    }
+    .diagnosis-box p { margin-bottom: 10px !important; }
+    /* Comparison */
+    .comparison-reading {
+      background: #faf5f0 !important;
+      border-left: 3px solid #8f7e6d !important;
+      border: 1px solid #e2d8cf !important;
+      padding: 12px 16px !important;
+      font-size: 11.5px !important;
+    }
+    /* Section num */
+    .section-num {
+      background: #ccc0b4 !important;
+      color: #39281f !important;
+    }
+    /* Kpi deltas */
+    .kpi-delta.up      { background: #fdf0ec !important; color: #B5614A !important; }
+    .kpi-delta.down    { background: #fee2e2 !important; color: #c0392b !important; }
+    .kpi-delta.neutral { background: #f5f0eb !important; color: #8f7e6d !important; }
+    .kpi-delta.star    { background: #fdf0ec !important; color: #B5614A !important; border: 1px solid #f0c4b6 !important; }
+    /* Footer */
+    .report-footer {
+      background: #39281f !important;
+      color: rgba(255,255,255,0.5) !important;
+      padding: 20px 0 !important;
+      margin-top: 10px !important;
+      break-inside: avoid !important;
+    }
+    .footer-brand { color: #ccc0b4 !important; }
+    .report-footer strong { color: #ccc0b4 !important; }
+    /* Divider */
+    .divider { background: #e2d8cf !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="report-header">
+  <div class="container">
+    <div class="header-top">
+      <div>
+        <div class="brand-eyebrow">Reporte de Desempeño · Redes Sociales</div>
+        <div class="brand-name">The Secret<br>by Zoraida Sandria</div>
+        <div class="report-subtitle">Instagram &amp; Facebook · Análisis mensual</div>
+      </div>
+      <div>
+        <div class="period-label">Mayo</div>
+        <span class="period-sub">2026</span>
+      </div>
+    </div>
+    <div class="header-divider"></div>
+    <div class="header-meta">
+      <div class="header-meta-item"><div class="meta-dot"></div> @zorysandria</div>
+      <div class="header-meta-item"><div class="meta-dot"></div> Ciudad Juárez, Chihuahua</div>
+      <div class="header-meta-item"><div class="meta-dot"></div> 6 Abr – 9 May 2026</div>
+      <div class="header-meta-item"><div class="meta-dot"></div> Colorimetría Premium</div>
+    </div>
+  </div>
+</header>
+
+<div class="download-bar">
+  <div class="container">
+    <span class="download-bar-title">The Secret · Ciclo Mayo 2026</span>
+    <button class="btn-download" onclick="window.print()">⬇ Descargar Reporte</button>
+  </div>
+</div>
+
+<main class="report-body">
+  <div class="container">
+
+    <!-- S1: RESUMEN EJECUTIVO -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">1</div>
+        <div>
+          <div class="section-eyebrow">Sección 1</div>
+          <div class="section-title">Resumen Ejecutivo</div>
+        </div>
+      </div>
+      <div class="executive-text">
+        El ciclo Mayo 2026 (6 abril – 9 mayo) marca un punto de inflexión significativo para <em>The Secret</em>: Instagram registra su mayor explosión de interacciones en toda la historia de la marca con un +279.1%, mientras que Facebook consolida su mejor ciclo de captación de nuevos seguidores en 2026 con +87.5% en seguimientos. El evento más relevante del período es el pico simultáneo del 1 de mayo, donde todas las métricas clave de ambas plataformas alcanzaron sus máximos históricos del ciclo — una señal de que el contenido publicado alrededor de esa fecha conectó de forma excepcional con la audiencia. Sin embargo, las conversaciones entrantes muestran su primera caída en varios ciclos (-24.2% IG). Facebook crece con solidez en espectadores y fidelización, mientras que Instagram avanza en visibilidad pero pierde terreno en conversión directa.
+      </div>
+      <div class="highlight-alert">
+        <strong>✦ Hito histórico del ciclo</strong>
+        Interacciones en Instagram: 1,600 · +279.1% — El mayor salto registrado en la historia de la marca en esta plataforma. El 1 de mayo marcó el pico: ~400 interacciones y ~3K visualizaciones en un solo día.
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-icon">👁</span>
+          <span class="kpi-value">100.2K</span>
+          <span class="kpi-label">Visualizaciones totales</span>
+          <span class="kpi-delta neutral">IG ↑1.7% · FB ↓5.7%</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">◎</span>
+          <span class="kpi-value">23.5K</span>
+          <span class="kpi-label">Alcance / Espectadores</span>
+          <span class="kpi-delta up">IG ↑35.4% · FB ↑29.6%</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">♡</span>
+          <span class="kpi-value">2,591</span>
+          <span class="kpi-label">Interacciones totales</span>
+          <span class="kpi-delta star">IG ↑279.1% ✦</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">↑</span>
+          <span class="kpi-value">160</span>
+          <span class="kpi-label">Nuevos seguidores</span>
+          <span class="kpi-delta up">FB ↑87.5%</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">◉</span>
+          <span class="kpi-value">144</span>
+          <span class="kpi-label">Contactos totales</span>
+          <span class="kpi-delta up">FB ↑6% · IG ↓6.7%</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">↺</span>
+          <span class="kpi-value">71</span>
+          <span class="kpi-label">Espectadores recurrentes FB</span>
+          <span class="kpi-delta up">↑153.6%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- S2: PLATAFORMAS -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">2</div>
+        <div>
+          <div class="section-eyebrow">Sección 2</div>
+          <div class="section-title">Desempeño por Plataforma</div>
+        </div>
+      </div>
+
+      <div class="platform-header ig">
+        <div class="platform-logo ig">📸</div>
+        <div><div class="platform-name">Instagram</div><div class="platform-handle">@zorysandria</div></div>
+        <div class="platform-followers">1,993 seguidores</div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Métrica</th><th>Resultado</th><th>Período anterior</th><th>Variación</th><th>KPI Objetivo</th><th>Estado</th></tr></thead>
+          <tbody>
+            <tr><td>Visualizaciones</td><td><strong>43,900</strong></td><td>43,167 (est.)</td><td>↑ 1.7%</td><td>+20%</td><td>🟡</td></tr>
+            <tr><td>Alcance</td><td><strong>7,600</strong></td><td>5,612 (est.)</td><td>↑ 35.4%</td><td>+15%</td><td>✅</td></tr>
+            <tr><td>Interacciones</td><td><strong>1,600</strong></td><td>422 (est.)</td><td>↑ 279.1% ✦</td><td>+10%</td><td>✅</td></tr>
+            <tr><td>Visitas al perfil</td><td><strong>691</strong></td><td>547 (est.)</td><td>↑ 26.3%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Nuevos seguidores</td><td><strong>40</strong></td><td>47 (est.)</td><td>↓ 14.9%</td><td>+10%</td><td>❌</td></tr>
+            <tr><td>Unfollows</td><td><strong>30</strong></td><td>26 (est.)</td><td>↑ 15.4%</td><td>—</td><td>🟡</td></tr>
+            <tr><td>Crecimiento neto</td><td><strong>+10</strong></td><td>—</td><td>—</td><td>—</td><td>🟡</td></tr>
+            <tr><td>Contactos totales</td><td><strong>56</strong></td><td>60 (est.)</td><td>↓ 6.7%</td><td>+25%</td><td>❌</td></tr>
+            <tr><td>Conversaciones iniciadas</td><td><strong>69</strong></td><td>91 (est.)</td><td>↓ 24.2%</td><td>—</td><td>❌</td></tr>
+            <tr><td>Contactos nuevos</td><td><strong>22</strong></td><td>23 (est.)</td><td>↓ 4.3%</td><td>—</td><td>🟡</td></tr>
+            <tr><td>Clics en enlace bio</td><td><strong>0</strong></td><td>0</td><td>—</td><td>—</td><td>❌</td></tr>
+            <tr><td>Engagement rate (alcance)</td><td><strong>21.1%</strong></td><td>~5.8%</td><td>↑ Explosivo</td><td>&gt;3%</td><td>✅</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="reading-box">
+        <strong>Lectura clave — Instagram</strong>
+        <ul>
+          <li>El +279.1% en interacciones es el indicador más relevante del ciclo. Significa que el contenido está generando respuesta emocional real — el algoritmo lo está amplificando y la audiencia está respondiendo activamente. Esto no es un rebote estadístico: es una señal de que algo en el mix de contenido conectó de forma distinta.</li>
+          <li>El alcance creció +35.4% pero los nuevos seguidores cayeron -14.9%. Esta paradoja indica que se llega a más personas pero el perfil no convierte. Por cada 17 visitas al perfil, solo 1 persona decide seguir la cuenta — una tasa de conversión del 5.8%.</li>
+          <li>Las conversaciones cayeron -24.2% a pesar de más visitas y más interacciones. Esto sugiere que el contenido más reciente genera engagement pasivo (likes, vistas) pero no está activando la decisión de escribir al privado — el CTA hacia DM necesita refuerzo urgente.</li>
+          <li>El link en bio tiene cero clics registrados. El enlace actual no está generando valor. Debe ser reemplazado por un link directo a WhatsApp o por un enlace que active acción real.</li>
+        </ul>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="platform-header fb">
+        <div class="platform-logo fb">👍</div>
+        <div><div class="platform-name">Facebook</div><div class="platform-handle">The Secret by Zoraida Sandria</div></div>
+        <div class="platform-followers">5,370 seguidores</div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Métrica</th><th>Resultado</th><th>Período anterior</th><th>Variación</th><th>KPI Objetivo</th><th>Estado</th></tr></thead>
+          <tbody>
+            <tr><td>Visualizaciones totales</td><td><strong>56,300</strong></td><td>59,700 (est.)</td><td>↓ 5.7%</td><td>+20%</td><td>❌</td></tr>
+            <tr><td>Visualizaciones Reels</td><td><strong>39,000</strong></td><td>35,747 (est.)</td><td>↑ 9.1%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Espectadores únicos</td><td><strong>15,900</strong></td><td>12,270 (est.)</td><td>↑ 29.6%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Espectadores recurrentes</td><td><strong>71</strong></td><td>28 (est.)</td><td>↑ 153.6% ✦</td><td>—</td><td>✅</td></tr>
+            <tr><td>Interacciones totales</td><td><strong>991</strong></td><td>1,035 (est.)</td><td>↓ 4.3%</td><td>+10%</td><td>🟡</td></tr>
+            <tr><td>Interacciones Reels</td><td><strong>681</strong></td><td>625 (est.)</td><td>↑ 9%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Tiempo reproducción Reels</td><td><strong>3d 10h</strong></td><td>3d 0h (est.)</td><td>↑ 11.3%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Visitas al perfil</td><td><strong>4,100</strong></td><td>3,641 (est.)</td><td>↑ 12.6%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Nuevos seguidores</td><td><strong>120</strong></td><td>64 (est.)</td><td>↑ 87.5%</td><td>+10%</td><td>✅</td></tr>
+            <tr><td>Seguimientos netos</td><td><strong>103</strong></td><td>49 (est.)</td><td>↑ 110.2%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Contactos totales</td><td><strong>88</strong></td><td>83 (est.)</td><td>↑ 6%</td><td>+25%</td><td>🟡</td></tr>
+            <tr><td>Contactos nuevos</td><td><strong>55</strong></td><td>50 (est.)</td><td>↑ 10%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Conversaciones iniciadas</td><td><strong>95</strong></td><td>93 (est.)</td><td>↑ 2.2%</td><td>—</td><td>✅</td></tr>
+            <tr><td>Clics en enlace</td><td><strong>1</strong></td><td>7 (est.)</td><td>↓ 85.7%</td><td>—</td><td>❌</td></tr>
+            <tr><td>Engagement rate (espect.)</td><td><strong>6.2%</strong></td><td>~8.4%</td><td>↓ leve</td><td>&gt;1%</td><td>✅</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="reading-box">
+        <strong>Lectura clave — Facebook</strong>
+        <ul>
+          <li>Los espectadores recurrentes (+153.6%) son la señal más valiosa de Facebook en todo el año. Significa que hay 71 personas que volvieron a ver contenido de Zory de forma voluntaria. Este grupo es el embrión de una comunidad fiel — son los más propensos a reservar y a recomendar.</li>
+          <li>Los nuevos seguidores (+87.5%) representan el mejor ciclo de captación en Facebook en 2026. El crecimiento neto de 103 seguidores en un mes duplica los resultados de los ciclos anteriores de este año.</li>
+          <li>La caída de visualizaciones totales (-5.7%) convive con el crecimiento de Reels (+9.1%) y espectadores (+29.6%). Esto indica que las publicaciones estáticas o carruseles están perdiendo tracción en el feed, mientras que el contenido en movimiento sigue creciendo.</li>
+          <li>La categoría asignada por Meta ("Tiendas de artículos personales y mercancías generales") es incorrecta para un salón de belleza. Acción prioritaria: cambiar la categoría a "Salón de belleza" desde la configuración de la página.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- S3: FORMATOS -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">3</div>
+        <div>
+          <div class="section-eyebrow">Sección 3</div>
+          <div class="section-title">Análisis por Formato de Contenido</div>
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Plataforma</th><th>Formato</th><th>Visualizaciones</th><th>Interacciones</th><th>ER estimado</th><th>Tendencia</th><th>Evaluación</th></tr></thead>
+          <tbody>
+            <tr><td>📸 Instagram</td><td>Reels + contenido orgánico</td><td>43,900</td><td>1,600</td><td>21.1% (alcance)</td><td>Pico 1 mayo</td><td><span class="tag tag-star">Explosivo</span></td></tr>
+            <tr><td>👍 Facebook</td><td>Reels</td><td>39,000</td><td>681</td><td>1.74%</td><td>↑ 9.1%</td><td><span class="tag tag-success">Creciendo</span></td></tr>
+            <tr><td>👍 Facebook</td><td>Publicaciones (todo)</td><td>44,600</td><td>735</td><td>1.65%</td><td>↑ 8.4%</td><td><span class="tag tag-success">Creciendo</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="reading-box" style="margin-top:16px;">
+        <strong>Lectura de formatos</strong>
+        <ul>
+          <li><strong>Los Reels son el formato dominante en ambas plataformas</strong> y los responsables del crecimiento. En Facebook, el tiempo de reproducción de Reels superó los 3 días en el período — lo que indica que la audiencia completa o casi completa los videos. En Instagram, la explosión de interacciones ocurrió principalmente en torno al 1 de mayo en contenido de video.</li>
+          <li><strong>Las publicaciones estáticas o carruseles en Facebook</strong> muestran rendimiento positivo (+8.4%) pero quedan por debajo de los Reels en engagement real. Es posible que estén inflando el conteo de piezas publicadas sin contribuir proporcionalmente al crecimiento.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- S4: FORTALEZAS -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">4</div>
+        <div>
+          <div class="section-eyebrow">Sección 4</div>
+          <div class="section-title">Fortalezas del Período</div>
+        </div>
+      </div>
+      <ul class="insight-list">
+        <li class="strength-item">
+          <div class="item-icon">✦</div>
+          <div><div class="item-title">Interacciones en Instagram: récord histórico de la marca (+279.1%)</div><div class="item-detail">El salto de ~422 a 1,600 interacciones en un ciclo es el mayor crecimiento porcentual registrado en toda la historia de The Secret en Instagram. Importa porque el algoritmo de Meta prioriza el contenido con alta interacción para distribuirlo orgánicamente a audiencias nuevas — es un efecto de bola de nieve que se puede aprovechar si se identifica qué lo generó.</div></div>
+        </li>
+        <li class="strength-item">
+          <div class="item-icon">✦</div>
+          <div><div class="item-title">Mejor ciclo de captación de seguidores en Facebook en 2026 (120 nuevos · +87.5%)</div><div class="item-detail">Facebook captó 120 nuevos seguidores, con seguimientos netos de 103 (+110.2%). Es el mejor resultado de crecimiento de comunidad en Facebook en todo el año 2026 y está muy por encima del promedio mensual del año (~60-93 en ciclos anteriores).</div></div>
+        </li>
+        <li class="strength-item">
+          <div class="item-icon">✦</div>
+          <div><div class="item-title">Alcance en Instagram: +35.4% — recuperación real tras la caída de Abril</div><div class="item-detail">En el ciclo de Abril, el alcance de IG había caído -1.9%. Este ciclo lo lleva a 7,600 personas alcanzadas, el nivel más alto del año 2026 en Instagram. Significa que el contenido está siendo distribuido a audiencias nuevas de forma orgánica.</div></div>
+        </li>
+        <li class="strength-item">
+          <div class="item-icon">✦</div>
+          <div><div class="item-title">Espectadores recurrentes en Facebook: 71 personas (+153.6%) — fidelización real</div><div class="item-detail">Este número es pequeño en términos absolutos pero su crecimiento es extraordinario. Los espectadores recurrentes son personas que volvieron a ver contenido de Zory voluntariamente. En una marca de servicios personales y de alto valor como un salón premium, este grupo es el de mayor probabilidad de conversión a cita.</div></div>
+        </li>
+        <li class="strength-item">
+          <div class="item-icon">✦</div>
+          <div><div class="item-title">Consistencia editorial: 191 piezas en el ciclo — volumen superior al benchmark</div><div class="item-detail">Facebook reporta "Superior a los demás" en frecuencia de publicación (104 piezas) y en Instagram el volumen de 87 piezas es "Similar al promedio". Mantener esta cadencia es fundamental para el posicionamiento algorítmico.</div></div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- S5: PUNTOS A MEJORAR -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">5</div>
+        <div>
+          <div class="section-eyebrow">Sección 5</div>
+          <div class="section-title">Puntos a Mejorar</div>
+        </div>
+      </div>
+      <ul class="insight-list">
+        <li class="improve-item">
+          <div class="item-icon">△</div>
+          <div><div class="item-title">Conversaciones en Instagram cayeron -24.2% — se rompe la tendencia positiva</div><div class="item-detail">En todos los ciclos anteriores, las conversaciones habían crecido de forma consistente. Este es el primer ciclo del año donde caen. El engagement creció (likes, vistas) pero la decisión de escribir al privado bajó. Los CTAs hacia DM perdieron fuerza — los bloques de historias E (Acompañamiento y DM) probablemente necesitan refuerzo.</div></div>
+        </li>
+        <li class="improve-item">
+          <div class="item-icon">△</div>
+          <div><div class="item-title">Crecimiento neto en Instagram: solo +10 seguidores tras 30 unfollows</div><div class="item-detail">Se ganaron 40 seguidores pero 30 dejaron de seguir — crecimiento neto de apenas 10 personas. Con 1,993 seguidores totales, la cuenta de Instagram sigue sin lograr superar las 2,000. Esto es síntoma de que el contenido atrae perfiles que no son el público objetivo, o de que las expectativas que genera el contenido no se alinean con lo que encuentran en el perfil.</div></div>
+        </li>
+        <li class="improve-item">
+          <div class="item-icon">△</div>
+          <div><div class="item-title">Categoría de negocio en Facebook es incorrecta — benchmarks sesgados</div><div class="item-detail">Meta está comparando a The Secret con "Tiendas de artículos personales y mercancías generales". Esto hace que todos los benchmarks de comparación del panel sean inválidos y distorsionados. Debe corregirse cuanto antes desde la configuración de la página de Facebook a "Salón de belleza" o "Servicios de belleza".</div></div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- S6: APRENDIZAJES -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">6</div>
+        <div>
+          <div class="section-eyebrow">Sección 6</div>
+          <div class="section-title">Aprendizajes Clave del Ciclo</div>
+        </div>
+      </div>
+      <ul class="insight-list">
+        <li class="learning-item">
+          <div class="item-icon">◈</div>
+          <div><div class="item-title">El 1 de mayo fue el mejor día del año en todas las métricas simultáneamente</div><div class="item-detail">IG: ~3K visualizaciones, ~400 interacciones, ~1.8K alcance. FB: ~3,500 visualizaciones, ~2K espectadores. Hay que identificar exactamente qué piezas se publicaron ese día o el 28-30 de abril y replicar ese patrón. El Día del Trabajo puede haber amplificado el alcance por mayor actividad en redes, pero la conexión del contenido fue el factor diferenciador.</div></div>
+        </li>
+        <li class="learning-item">
+          <div class="item-icon">◈</div>
+          <div><div class="item-title">Alto engagement no garantiza más contactos — son dos embudos distintos</div><div class="item-detail">Este ciclo demuestra que es posible tener +279.1% en interacciones y al mismo tiempo -24.2% en conversaciones. El engagement (likes, vistas, guardados) es un indicador de resonancia emocional; los DMs son un indicador de intención de compra. Los Reels generan engagement, las historias generan DMs — y ambos necesitan activación diferenciada.</div></div>
+        </li>
+        <li class="learning-item">
+          <div class="item-icon">◈</div>
+          <div><div class="item-title">En Facebook, los Reels superan a las publicaciones estáticas en toda métrica de valor</div><div class="item-detail">Con visualizaciones totales bajando -5.7% pero Reels subiendo +9.1% y espectadores únicos +29.6%, el dato es claro: el feed estático de FB está perdiendo relevancia para la audiencia de The Secret. Cada pieza que no sea video tiene rendimiento decreciente en Facebook.</div></div>
+        </li>
+        <li class="learning-item">
+          <div class="item-icon">◈</div>
+          <div><div class="item-title">Los espectadores recurrentes de FB (+153.6%) confirman que se está formando un núcleo de comunidad leal</div><div class="item-detail">Este grupo de 71 personas es el activo más valioso del ciclo. Son personas que vuelven — lo que significa que el contenido no solo las alcanza, sino que las retiene. La estrategia debería nutrir activamente a este segmento con contenido de autoridad y humanización de Zory (pilar 3) para convertirlos en clientes o referidores.</div></div>
+        </li>
+        <li class="learning-item">
+          <div class="item-icon">◈</div>
+          <div><div class="item-title">Existe una brecha entre visibilidad (crecimiento) y conversión (estancada) que es el problema central</div><div class="item-detail">Visibilidad: IG alcance +35.4%, FB espectadores +29.6%, FB seguimientos +87.5%. Conversión: IG conversaciones -24.2%, IG contactos -6.7%, clics enlace ≈0. The Secret está ganando audiencia pero no está activando suficientemente el siguiente paso. El sistema funciona para atraer — falla en convertir esa atención en acción.</div></div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- S7: COMPARACIÓN ESTRATEGIA -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">7</div>
+        <div>
+          <div class="section-eyebrow">Sección 7</div>
+          <div class="section-title">Comparación con la Estrategia Planteada</div>
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>KPI Objetivo mensual</th><th>Meta planteada</th><th>Resultado IG</th><th>Resultado FB</th><th>Evaluación</th></tr></thead>
+          <tbody>
+            <tr><td>Alcance total</td><td>+15%</td><td>+35.4% ✅</td><td>+29.6% espect. ✅ / -5.7% vis. ❌</td><td><span class="tag tag-success">Superado en IG · Mixto FB</span></td></tr>
+            <tr><td>Visualizaciones Reels</td><td>+20%</td><td>+1.7% (total) 🟡</td><td>+9.1% (Reels) 🟡</td><td><span class="tag tag-warn">Por debajo de la meta</span></td></tr>
+            <tr><td>Interacciones</td><td>+10%</td><td>+279.1% ✅</td><td>-4.3% ❌</td><td><span class="tag tag-star">Récord IG · Débil FB</span></td></tr>
+            <tr><td>Mensajes recibidos</td><td>+25%</td><td>-6.7% contactos ❌</td><td>+6% / +10% nuevos ✅</td><td><span class="tag tag-warn">Meta no alcanzada</span></td></tr>
+            <tr><td>Seguidores nuevos</td><td>+10%</td><td>-14.9% ❌</td><td>+87.5% ✅</td><td><span class="tag tag-warn">Polarizado: FB supera, IG falla</span></td></tr>
+            <tr><td>Reels semanales (3-4/sem.)</td><td>Constante</td><td>87 piezas IG</td><td>104 piezas FB</td><td><span class="tag tag-success">Mantenido</span></td></tr>
+            <tr><td>Conversión perfil IG</td><td>Diagnóstico activo</td><td>5.8% visita→follow</td><td>—</td><td><span class="tag tag-danger">Sin resolver</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="comparison-reading">
+        La estrategia planteada para este ciclo priorizó el crecimiento de alcance, interacciones y mensajes. El resultado es desigual pero con señales muy positivas: el alcance de Instagram superó con creces la meta (35.4% vs 15% objetivo), y las interacciones en Instagram rompieron todos los registros históricos. Donde la estrategia no logró sus metas es en los indicadores de conversión — mensajes e incorporación de nuevos seguidores en IG — lo que valida que el foco del siguiente ciclo debe ser el puente entre visibilidad y conversión.
+      </div>
+    </div>
+
+    <!-- S8: DIAGNÓSTICO -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">8</div>
+        <div>
+          <div class="section-eyebrow">Sección 8</div>
+          <div class="section-title">Interpretación y Diagnóstico General</div>
+        </div>
+      </div>
+      <div class="diagnosis-box">
+        <p>The Secret by Zoraida Sandria atraviesa en este ciclo su momento de mayor madurez algorítmica desde el inicio de la estrategia digital. El patrón de crecimiento que se está consolidando es el de una marca que ha aprendido a generar contenido que resuena emocionalmente — el pico del 1 de mayo no es un accidente: es el resultado acumulado de meses de refinamiento en el tono identitario y emocional que se empezó a trabajar en Febrero y que generó el pico de Marzo. El contenido que presenta a Zory como referente y como persona, no solo como técnica, sigue siendo el motor de crecimiento.</p>
+        <p>La salud general de la cuenta es positiva pero asimétrica. Facebook está madurando como canal de fidelización y captación — los espectadores recurrentes (+153.6%) y los nuevos seguidores (+87.5%) son señales de que la comunidad en FB está respondiendo a un sistema de contenido que ya funciona. Instagram, en cambio, está en un momento de tensión productiva: el alcance crece, las interacciones explotan, pero la conversión sigue siendo el eslabón roto. La cuenta de IG tiene 1,993 seguidores después de más de 8 meses de estrategia estructurada — lo que confirma que el perfil funciona mejor como canal de descubrimiento y posicionamiento que como canal de captación directa.</p>
+        <p>El dato que más debe preocupar estratégicamente es la caída simultánea de conversaciones en IG (-24.2%) en un ciclo donde el engagement explotó. Esto sugiere que el tipo de contenido que generó el pico de interacciones fue de consumo pasivo — probablemente videos con alto retención o contenido aspiracional — pero que no activó la intención de acción inmediata. Reequilibrar este mix entre contenido de atracción y contenido de conversión es la prioridad táctica más urgente.</p>
+        <p>A nivel de comunidad, The Secret tiene en FB un activo latente: 5,370 seguidores con altísima proporción femenina (96.3%), concentrados en el rango de 25-44 años, que es exactamente el perfil ideal de cliente de colorimetría premium. El siguiente paso lógico es construir contenido específico para activar a ese segmento que ya sigue pero que aún no reserva.</p>
+      </div>
+    </div>
+
+    <!-- S9: RECOMENDACIONES -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">9</div>
+        <div>
+          <div class="section-eyebrow">Sección 9</div>
+          <div class="section-title">Recomendaciones para la Próxima Estrategia</div>
+        </div>
+      </div>
+      <ul class="insight-list">
+        <li class="rec-item">
+          <div class="rec-number">1</div>
+          <div>
+            <div class="rec-title">Optimizar el perfil de Instagram desde cero: bio, highlights y primeras 9 fotos</div>
+            <div class="rec-why">📌 Por qué: La tasa de conversión perfil→seguidor es 5.8% (solo 1 de cada 17 visitas se convierte). Con 691 visitas al perfil en este ciclo, una mejora al 15% habría generado 104 nuevos seguidores en lugar de 40. La bio debe comunicar propuesta de valor única en 2 líneas: quién es Zory, qué problema resuelve, y una llamada a la acción hacia WhatsApp. Los highlights deben incluir como primera pieza una presentación de Zory y testimonios reales.</div>
+            <div class="rec-how">📏 Cómo medir: Tasa de conversión visitas/nuevos seguidores en el próximo ciclo. Meta: superar 12%.</div>
+          </div>
+        </li>
+        <li class="rec-item">
+          <div class="rec-number">2</div>
+          <div>
+            <div class="rec-title">Sustituir el enlace en bio por un link directo a WhatsApp con mensaje predefinido</div>
+            <div class="rec-why">📌 Por qué: El enlace actual tiene 0 clics en IG y prácticamente 0 en FB. Cambiar el destino a un link de WhatsApp Business con texto preescrito ("Hola Zory, vi tu perfil y me gustaría información sobre mis servicios") elimina completamente la fricción entre ver el contenido y contactar. Es el cambio de mayor retorno inmediato con el menor costo de implementación.</div>
+            <div class="rec-how">📏 Cómo medir: Clics en el enlace bio en el próximo ciclo. Meta: mínimo 20 clics.</div>
+          </div>
+        </li>
+        <li class="rec-item">
+          <div class="rec-number">3</div>
+          <div>
+            <div class="rec-title">Identificar y replicar el contenido del 1 de mayo: auditoría inmediata del top post del ciclo</div>
+            <div class="rec-why">📌 Por qué: El 1 de mayo marcó el pico histórico del ciclo en todas las métricas simultáneamente. Es imprescindible saber qué pieza (o piezas) se publicaron ese día o los 2-3 días previos, cuál fue el hook exacto, el formato, el tono y la duración. Buscarla en el panel de "Contenido destacado" de Meta Business Suite es la primera tarea del ciclo nuevo.</div>
+            <div class="rec-how">📏 Cómo medir: Crear 2-3 Reels con estructura similar y medir si superan las 2.5K visualizaciones en los primeros 5 días.</div>
+          </div>
+        </li>
+        <li class="rec-item">
+          <div class="rec-number">4</div>
+          <div>
+            <div class="rec-title">Corregir la categoría de negocio en Facebook a "Salón de belleza" o "Servicios de belleza"</div>
+            <div class="rec-why">📌 Por qué: La categoría actual ("Tiendas de artículos personales y mercancías generales") distorsiona todos los benchmarks de comparación de Meta Business Suite. Es una corrección técnica de 2 minutos con impacto directo en la calidad del análisis mensual.</div>
+            <div class="rec-how">📏 Cómo medir: Verificar que el panel de comparación muestre una categoría coherente en el próximo análisis.</div>
+          </div>
+        </li>
+        <li class="rec-item">
+          <div class="rec-number">5</div>
+          <div>
+            <div class="rec-title">Activar a los espectadores recurrentes de FB con contenido de autoridad directa de Zory</div>
+            <div class="rec-why">📌 Por qué: Los 71 espectadores recurrentes (+153.6%) son el grupo más cercano a convertirse en clientes. Ya regresaron voluntariamente — están interesados. Una secuencia de 3-4 piezas donde Zory habla directamente a cámara sobre su proceso, su filosofía y sus resultados tendría alta probabilidad de activar DMs de este segmento.</div>
+            <div class="rec-how">📏 Cómo medir: Espectadores recurrentes en el próximo ciclo + contactos nuevos en FB. Meta: mantener espect. recurrentes por encima de 70.</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</main>
+
+<footer class="report-footer">
+  <div class="container">
+    <span class="footer-brand">The Secret by Zoraida Sandria</span>
+    <p class="footer-line">Preparado por <strong>Estrategia Digital</strong> · Período: 6 Abril – 9 Mayo 2026 · Generado: Mayo 2026</p>
+    <p class="footer-line" style="font-size:10.5px; margin-top:4px;">Reporte de carácter confidencial · Uso exclusivo de la marca</p>
+  </div>
+</footer>
+
+</body>
+</html>
